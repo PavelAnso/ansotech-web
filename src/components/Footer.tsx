@@ -1,0 +1,7 @@
+export function Footer() {
+  return (
+    <footer>
+      <p>© 2026 AnsoTech</p>
+    </footer>
+  );
+}
