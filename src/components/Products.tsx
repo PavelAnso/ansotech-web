@@ -1,7 +1,7 @@
-export function Products() {
+export default function Products() {
   return (
-    <div>
+    <footer>
       <h2>Productos</h2>
-    </div>
+    </footer>
   );
 }
