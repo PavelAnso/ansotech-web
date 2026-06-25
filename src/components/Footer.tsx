@@ -1,9 +1,12 @@
 import {
   Mail,
   Phone,
-  Globe,
   MessageCircle,
+  Globe,
 } from "lucide-react";
+
+import { FaFacebook, FaLinkedin } from 'react-icons/fa';
+
 
 export default function Footer() {
   return (
@@ -100,14 +103,14 @@ export default function Footer() {
                 href="#"
                 className="hover:text-blue-400 transition"
               >
-                <Globe size={22} />
+                <FaFacebook size={22} />
               </a>
 
               <a
                 href="#"
                 className="hover:text-blue-400 transition"
               >
-                <MessageCircle size={22} />
+                <FaLinkedin size={22} />
               </a>
 
             </div>

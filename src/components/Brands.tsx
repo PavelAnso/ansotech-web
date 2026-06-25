@@ -1,5 +1,7 @@
-export default function Brands() {
-   
+import { GrHp } from 'react-icons/gr';
+
+//export default function Brands() {
+  export default function IconoHP() { 
  const brands = [
     "Lenovo",
     "Dell",
